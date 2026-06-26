@@ -1,0 +1,11 @@
+name: alignment_env
+channels:
+  - bioconda
+  - conda-forge
+dependencies:
+  - bioconda::bedtools
+  - pip
+  - python=3.10
+  - bioconda::samtools
+
+prefix: "/Users/colinwang/miniconda3/envs/alignment_env"
